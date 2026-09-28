@@ -1,0 +1,7 @@
+﻿# IDE files
+.idea/
+.vscode/
+
+# Flutter and Dart generated files
+.dart_tool/
+build/
